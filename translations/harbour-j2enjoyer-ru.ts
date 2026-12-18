@@ -4,14 +4,19 @@
 <context>
     <name>AboutPage</name>
     <message>
+        <location filename="../qml/pages/AboutPage.qml" line="30"/>
+        <source>Enjoyer!</source>
+        <translation>Наслаждающийся!</translation>
+    </message>
+    <message>
         <location filename="../qml/pages/AboutPage.qml" line="56"/>
-        <source>A helper application for all the J2 Enjoyers.</source>
-        <translation>Приложение, помогающее всем наслаждающимся J2.</translation>
+        <source>A helper application made by Enjoyers, for Enjoyers.</source>
+        <translation>Приложение, созданное наслаждающимися, для наслаждающихся.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="64"/>
-        <source>This project is licensed under GNU GPL 3.0. Copyright (c) 2025 roundedrectangle</source>
-        <translation>Проект имеет лицензию GNU GPL 3.0. Copyright (c) 2025 roundedrectangle</translation>
+        <source>This project is licensed under GNU GPL 3.0. Copyright (c) %1 roundedrectangle</source>
+        <translation>Проект имеет лицензию GNU GPL 3.0. Copyright (c) %1 roundedrectangle</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="75"/>
@@ -37,7 +42,7 @@
 <context>
     <name>CoverPage</name>
     <message numerus="yes">
-        <location filename="../qml/cover/CoverPage.qml" line="58"/>
+        <location filename="../qml/cover/CoverPage.qml" line="64"/>
         <source>sold out of %n</source>
         <comment>after a number of units, e.g. 1500 [in big] &lt;new line&gt; sold out of 2000</comment>
         <translation>
@@ -69,6 +74,11 @@
         <source>J2: Enjoyer!</source>
         <translation>J2: Наслаждающийся!</translation>
     </message>
+    <message>
+        <location filename="../qml/pages/FirstPage.qml" line="54"/>
+        <source>Enjoyer!</source>
+        <translation>Наслаждающийся!</translation>
+    </message>
     <message numerus="yes">
         <location filename="../qml/pages/FirstPage.qml" line="71"/>
         <source>sold out of %n</source>
@@ -80,7 +90,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/FirstPage.qml" line="91"/>
+        <location filename="../qml/pages/FirstPage.qml" line="98"/>
         <source>The product will not be produced as %n units were not supported by %1</source>
         <comment>%1 is date</comment>
         <translation>
@@ -90,7 +100,7 @@
         </translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/FirstPage.qml" line="92"/>
+        <location filename="../qml/pages/FirstPage.qml" line="99"/>
         <source>The product will be produced as %n units were supported by %1</source>
         <comment>%1 is date</comment>
         <translation>
@@ -100,13 +110,13 @@
         </translation>
     </message>
     <message>
-        <location filename="../qml/pages/FirstPage.qml" line="119"/>
+        <location filename="../qml/pages/FirstPage.qml" line="127"/>
         <source>ended</source>
         <comment>after the duration before the deadline, e.g. 3 MONTHS AGO &lt;new line&gt; ended</comment>
         <translation>закончился</translation>
     </message>
     <message>
-        <location filename="../qml/pages/FirstPage.qml" line="120"/>
+        <location filename="../qml/pages/FirstPage.qml" line="128"/>
         <source>will end</source>
         <comment>after the duration before the deadline, e.g. IN 3 MONTHS &lt;new line&gt; will end</comment>
         <translation>закончится</translation>
@@ -115,9 +125,9 @@
         <location filename="../qml/pages/FirstPage.qml" line="79"/>
         <source>%Ln% funded</source>
         <translation>
-            <numerusform>%Ln спонсирован</numerusform>
-            <numerusform>%Ln спонсировано</numerusform>
-            <numerusform>%Ln спонсировано</numerusform>
+            <numerusform>%Ln% спонсирован</numerusform>
+            <numerusform>%Ln% спонсировано</numerusform>
+            <numerusform>%Ln% спонсировано</numerusform>
         </translation>
     </message>
     <message>
@@ -126,7 +136,7 @@
         <translation>Наслаждаться в Браузере</translation>
     </message>
     <message numerus="yes">
-        <location filename="../qml/pages/FirstPage.qml" line="93"/>
+        <location filename="../qml/pages/FirstPage.qml" line="100"/>
         <source>The product will only be produced if %n units are supported by %1</source>
         <comment>%1 is date</comment>
         <translation>
@@ -159,42 +169,47 @@
         <translation>Предзаказ Jolla Phone</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="64"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="63"/>
         <source>Jolla Phone (Sep 2026)</source>
         <translation>Jolla Phone (Сентябрь 2026)</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="74"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="67"/>
+        <source>Jolla smartTab</source>
+        <translation>Jolla smartTab</translation>
+    </message>
+    <message>
+        <location filename="../qml/pages/SettingsPage.qml" line="76"/>
         <source>Auto-update</source>
         <translation>Автообновление</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="87"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="89"/>
         <source>Auto-update interval, in seconds: %1</source>
         <translation>Интервал автообновления, в секундах: %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="88"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="90"/>
         <source>Auto-update interval, in seconds</source>
         <translation>Интервал автообновления, в секундах</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="109"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="111"/>
         <source>Auto-update in background</source>
         <translation>Автообновлять в фоне</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="122"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="124"/>
         <source>Background auto-update interval, in seconds: %1</source>
         <translation>Интервал фонового автообновления, в секундах: %1</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="123"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="125"/>
         <source>Background auto-update interval, in seconds</source>
         <translation>Интервал фонового автообновления, в секундах</translation>
     </message>
     <message>
-        <location filename="../qml/pages/SettingsPage.qml" line="145"/>
+        <location filename="../qml/pages/SettingsPage.qml" line="147"/>
         <source>Enjoy failures in Events</source>
         <translation>Провалы в наслаждениях в Событиях</translation>
     </message>
@@ -202,14 +217,24 @@
 <context>
     <name>harbour-j2enjoyer</name>
     <message>
-        <location filename="../qml/harbour-j2enjoyer.qml" line="30"/>
+        <location filename="../qml/harbour-j2enjoyer.qml" line="31"/>
         <source>Enjoying failure!</source>
         <translation>Не удалось насладиться!</translation>
     </message>
     <message>
-        <location filename="../qml/harbour-j2enjoyer.qml" line="73"/>
+        <location filename="../qml/harbour-j2enjoyer.qml" line="82"/>
         <source>Error %1</source>
         <translation>Ошибка %1</translation>
+    </message>
+    <message>
+        <location filename="../qml/harbour-j2enjoyer.qml" line="82"/>
+        <source>Error %1 (%2)</source>
+        <translation>Ошибка %1 (%2)</translation>
+    </message>
+    <message>
+        <location filename="../qml/harbour-j2enjoyer.qml" line="87"/>
+        <source>Unsupported page layout</source>
+        <translation>Неподдерживаемый макет страницы</translation>
     </message>
 </context>
 </TS>

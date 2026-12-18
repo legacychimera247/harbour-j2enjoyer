@@ -4,14 +4,6 @@
 <context>
     <name>AboutPage</name>
     <message>
-        <source>A helper application for all the J2 Enjoyers.</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
-        <source>This project is licensed under GNU GPL 3.0. Copyright (c) 2025 roundedrectangle</source>
-        <translation type="unfinished"></translation>
-    </message>
-    <message>
         <source>Translations</source>
         <translation type="unfinished"></translation>
     </message>
@@ -25,6 +17,18 @@
     </message>
     <message>
         <source>ISC License</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Enjoyer!</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>A helper application made by Enjoyers, for Enjoyers.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>This project is licensed under GNU GPL 3.0. Copyright (c) %1 roundedrectangle</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
@@ -104,6 +108,10 @@
         <comment>after the duration before the deadline, e.g. 3 MONTHS AGO &lt;new line&gt; ended</comment>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Enjoyer!</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>SettingsPage</name>
@@ -155,6 +163,10 @@
         <source>Jolla Phone Pre-order</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <source>Jolla smartTab</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>harbour-j2enjoyer</name>
@@ -164,6 +176,14 @@
     </message>
     <message>
         <source>Error %1</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Error %1 (%2)</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <source>Unsupported page layout</source>
         <translation type="unfinished"></translation>
     </message>
 </context>
