@@ -57,13 +57,15 @@ Page {
                         menu: ContextMenu {
                             MenuItem {
                                 text: qsTr("Jolla Phone Pre-order")
-                                onClicked:
-                                    pathField.text = config.pagePath = "/products/jolla-phone-preorder"
+                                onClicked: pathField.text = config.pagePath = "/products/jolla-phone-preorder"
                             }
                             MenuItem {
                                 text: qsTr("Jolla Phone (Sep 2026)")
-                                onClicked:
-                                    pathField.text = config.pagePath = "/products/jolla-phone-sept-26"
+                                onClicked: pathField.text = config.pagePath = "/products/jolla-phone-sept-26"
+                            }
+                            MenuItem {
+                                text: qsTr("Jolla smartTab")
+                                onClicked: pathField.text = config.pagePath = "/pages/smartpad"
                             }
                         }
                     }

@@ -1,6 +1,6 @@
-# J2: Enjoyer!
+# Enjoyer! 2
 
-J2 Enjoyer.
+Enjoyer! 2 (previously J2: Enjoyer).
 
 # Credits
 

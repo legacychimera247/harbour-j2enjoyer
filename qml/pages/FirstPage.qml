@@ -51,7 +51,7 @@ Page {
             Behavior on opacity { FadeAnimator {} }
 
             PageHeader {
-                title: qsTr("J2: Enjoyer!")
+                title: isJ2 ? qsTr("J2: Enjoyer!") : qsTr("Enjoyer!")
                 description: productTitle
             }
 
@@ -79,51 +79,60 @@ Page {
                 valueText: qsTr("%Ln% funded", '', percentage)
             }
 
-            Label {
-                x: Theme.horizontalPageMargin
-                width: parent.width - 2*x
-                //bottomPadding: Theme.paddingMedium
-                color: Theme.highlightColor
-                font.pixelSize: Theme.fontSizeSmall
-                wrapMode: Text.Wrap
-                text: (endTime < approximateCurrentTime
-                       ? (total > number
-                          ? qsTr("The product will not be produced as %n units were not supported by %1", "%1 is date", total)
-                          : qsTr("The product will be produced as %n units were supported by %1", "%1 is date", total))
-                       : qsTr("The product will only be produced if %n units are supported by %1", "%1 is date", total)
-                       ).arg(Format.formatDate(new Date(endTime*1000), Formatter.DateFull))
-            }
+            Column {
+                width: parent.width
+                visible: !!endTime
 
-            Label {
-                x: Theme.horizontalPageMargin
-                width: parent.width - 2*x
-                //bottomPadding: Theme.paddingMedium
-                color: Theme.highlightColor
-                font.pixelSize: Theme.fontSizeHuge
-
-                Timer {
-                    running: !loading && Qt.application.state === Qt.ApplicationActive
-                    triggeredOnStart: true
-                    repeat: true
-                    interval: 1000
-                    onTriggered:
-                        parent.text = Format.formatDate(new Date(endTime*1000), Formatter.DurationElapsed)
+                Label {
+                    id: endTimeLabel
+                    x: Theme.horizontalPageMargin
+                    width: parent.width - 2*x
+                    //bottomPadding: Theme.paddingMedium
+                    color: Theme.highlightColor
+                    font.pixelSize: Theme.fontSizeSmall
+                    wrapMode: Text.Wrap
+                    text: {
+                        if (!endTime) return ''
+                        return (endTime < approximateCurrentTime
+                           ? (total > number
+                              ? qsTr("The product will not be produced as %n units were not supported by %1", "%1 is date", total)
+                              : qsTr("The product will be produced as %n units were supported by %1", "%1 is date", total))
+                           : qsTr("The product will only be produced if %n units are supported by %1", "%1 is date", total)
+                           ).arg(Format.formatDate(new Date(endTime*1000), Formatter.DateFull))
+                    }
                 }
-            }
-            Label {
-                x: Theme.horizontalPageMargin
-                width: parent.width - 2*x
-                color: Theme.secondaryHighlightColor
-                font.pixelSize: Theme.fontSizeMedium
-                text: endTime < approximateCurrentTime
-                      ? qsTr("ended", "after the duration before the deadline, e.g. 3 MONTHS AGO <new line> ended")
-                      : qsTr("will end", "after the duration before the deadline, e.g. IN 3 MONTHS <new line> will end")
+
+                Label {
+                    x: Theme.horizontalPageMargin
+                    width: parent.width - 2*x
+                    //bottomPadding: Theme.paddingMedium
+                    color: Theme.highlightColor
+                    font.pixelSize: Theme.fontSizeHuge
+
+                    Timer {
+                        running: !loading && Qt.application.state === Qt.ApplicationActive && !!endTime
+                        triggeredOnStart: true
+                        repeat: true
+                        interval: 1000
+                        onTriggered:
+                            parent.text = Format.formatDate(new Date(endTime*1000), Formatter.DurationElapsed)
+                    }
+                }
+                Label {
+                    x: Theme.horizontalPageMargin
+                    width: parent.width - 2*x
+                    color: Theme.secondaryHighlightColor
+                    font.pixelSize: Theme.fontSizeMedium
+                    text: endTime < approximateCurrentTime
+                          ? qsTr("ended", "after the duration before the deadline, e.g. 3 MONTHS AGO <new line> ended")
+                          : qsTr("will end", "after the duration before the deadline, e.g. IN 3 MONTHS <new line> will end")
+                }
             }
 
             PagedView {
                 id: picturesView
                 width: parent.width
-                height: Theme.itemSizeExtraLarge * 3
+                height: Theme.itemSizeExtraLarge * 4
                 model: images
 
                 delegate: Image {
@@ -131,7 +140,7 @@ Page {
                     width: PagedView.contentWidth
                     height: PagedView.contentHeight
                     source: modelData
-                    fillMode: Image.PreserveAspectCrop
+                    fillMode: Image.PreserveAspectFit
 
                     // HighlightImage is kinda broken, so we use this
                     layer {

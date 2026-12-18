@@ -27,7 +27,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.'
             width: parent.width
 
             PageHeader {
-                title: "J2: Enjoyer!"
+                title: qsTr("Enjoyer!")
             }
 
             Image {
@@ -53,7 +53,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.'
                     bottomPadding: Theme.paddingLarge
                     wrapMode: Text.Wrap
                     color: Theme.highlightColor
-                    text: qsTr("A helper application for all the J2 Enjoyers.")
+                    text: qsTr("A helper application made by Enjoyers, for Enjoyers.")
                 }
 
                 Label {
@@ -61,7 +61,7 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.'
                     width: parent.width - 2*x
                     wrapMode: Text.Wrap
                     color: Theme.highlightColor
-                    text: qsTr("This project is licensed under GNU GPL 3.0. Copyright (c) 2025 roundedrectangle")
+                    text: qsTr("This project is licensed under GNU GPL 3.0. Copyright (c) %1 roundedrectangle").arg(2026)
                 }
 
                 ButtonLayout {

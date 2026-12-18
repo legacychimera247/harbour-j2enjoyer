@@ -1,6 +1,6 @@
 Name:       harbour-j2enjoyer
 
-Summary:    An application for J2 Enjoyers!
+Summary:    An application for all Enjoyers!
 Version:    1.1.1
 Release:    1
 License:    LICENSE
