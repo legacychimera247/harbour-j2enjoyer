@@ -1,4 +1,4 @@
-import QtQuick 2.0
+import QtQuick 2.6
 import Sailfish.Silica 1.0
 
 Page {
@@ -123,6 +123,10 @@ OR IN CONNECTION WITH THE USE OR PERFORMANCE OF THIS SOFTWARE.'
                             id: licenseLabel
                             x: Theme.horizontalPageMargin
                             width: parent.width - 2*x
+                            bottomPadding: Theme.paddingLarge
+                            font.pixelSize: Theme.fontSizeSmall
+                            color: Theme.secondaryHighlightColor
+                            wrapMode: Text.Wrap
                         }
                     }
                 }
