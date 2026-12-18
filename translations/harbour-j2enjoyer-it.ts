@@ -11,7 +11,7 @@
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="56"/>
         <source>A helper application made by Enjoyers, for Enjoyers.</source>
-        <translation>Un&apos;applicazione per i fan fatta da fan.</translation>
+        <translation>Un&apos;applicazione fatta dai fan, per i fan.</translation>
     </message>
     <message>
         <location filename="../qml/pages/AboutPage.qml" line="64"/>
